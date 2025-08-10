@@ -8,14 +8,16 @@
     <link rel="icon" href="assets/imagens/aura.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
+
     <style>
         :root {
-            --cor-destaque: #531a02;
-            --cor-secundaria: #a93304;
-            --cor-principal: #993d31;
+            --cor-destaque: #4A6349;
+            --cor-secundaria: #A0B99F;
+            --cor-principal: #C8D8BF;
             --cor-fundo: #f8f9fa;
             --cor-branco: #ffffff;
             --cor-texto: #ffff;
@@ -997,9 +999,11 @@
             .btn-login span {
                 display: none;
             }
+
             .filter-section {
                 display: none;
             }
+
             #loanModal .modal-content {
                 flex-direction: column;
                 max-width: 400px;
@@ -1190,14 +1194,14 @@
             <p>&copy; 2025 Aura. Todos os direitos reservados.</p>
         </div>
     </footer>
-    
+
     <script type="module">
         // Importa as instâncias de serviço do seu arquivo de configuração
         import { db, booksCollection, loansCollection } from './firebase-config.js';
-        
+
         // Importa as funções modulares do Firestore
         import { query, getDocs, onSnapshot, addDoc, updateDoc, where, doc, writeBatch } from 'https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore.js';
-        
+
         const loanModal = document.getElementById('loanModal');
         const myBooksModal = document.getElementById('myBooksModal');
         const confirmLoanBtn = document.getElementById('confirmLoanBtn');
